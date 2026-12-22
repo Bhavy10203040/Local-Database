@@ -1,0 +1,22 @@
+
+Aarav Sharma,10-A,1001
+Ananya Verma,10-A,1002
+Rohan Gupta,10-A,1003
+Priya Singh,10-A,1004
+Arjun Mehta,10-A,1005
+Ishita Jain,10-B,1006
+Kabir Malhotra,10-B,1007
+Sneha Patel,10-B,1008
+Aditya Kumar,10-B,1009
+Riya Agarwal,10-B,1010
+Vivaan Shah,11-A,1101
+Diya Kapoor,11-A,1102
+Reyansh Mishra,11-A,1103
+Meera Joshi,11-A,1104
+Advait Rao,11-A,1105
+Sara Khan,11-B,1106
+Dhruv Bansal,11-B 1107
+Aanya Choudhary,11-B,1108
+Krish Yadav,11-B,1109
+Pihu Sethi,11-B,1110
+Atharv Das,12-A,1201
