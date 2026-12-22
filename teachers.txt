@@ -1,18 +1,20 @@
-Rajesh Sharma 10-A Mathematics
-Priya Verma 10-A Physics 
-Amit Gupta 10-A Computer Science
-Neha Singh 10-A Chemistry
-Vikram Mehta 10-A English	
-Anjali Jain	10-B Mathematics 
-Sandeep Kumar 10-B Physics	 
-Ritu Malhotra 10-B Computer Science
-Kavita Agarwal 10-B Chemistry
-Mohit Shah 11-A Computer Science
-Pooja Kapoor 10-B Biology
-Ankit Mishra 11-A Mathematics
-Swati Joshi	11-A English
-Meenakshi Khan 11-A Physics	
-Nitin Bansal 11-B English
-Shalini Yadav 11-B Chemistry	
-Gaurav Sethi 11-B Mathematics	
-Divya Nair 11-B Computer Science
+TCH001,Rajesh Sharma,Mathematics,10-A
+TCH002,Priya Verma,Physics,11-A
+TCH003,Amit Gupta,Computer Science,11-B
+TCH004,Neha Singh,Chemistry,12-B
+TCH005,Vikram Mehta,English,10-B
+TCH006,Anjali Jain,Mathematics,12-A
+TCH007,Sandeep Kumar,Physics,10-A
+TCH008,Ritu Malhotra,Computer Science,10-B
+TCH009,Deepak Patel,Computer Science,12-A
+TCH010,Kavita Agarwal,Chemistry,10-A
+TCH011,Mohit Shah,Computer Science,12-B
+TCH012,Pooja Kapoor,English,11-A
+TCH013,Ankit Mishra,Mathematics,11-B
+TCH014,Swati Joshi,English,12-A
+TCH015,Rahul Rao,Physics,11-B
+TCH016,Meenakshi Khan,Physics,12-B
+TCH017,Nitin Bansal,Computer Science,11-A
+TCH018,Shalini Yadav,Chemistry,11-A
+TCH019,Gaurav Sethi,Mathematics,10-B
+TCH020,Divya Nair,Computer Science,10-A
